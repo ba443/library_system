@@ -1,0 +1,11 @@
+BOOK|B001|The Great Gatsby|1925|F. Scott Fitzgerald|Fiction|3|2
+BOOK|B002|To Kill a Mockingbird|1960|Harper Lee|Fiction|2|2
+BOOK|B003|A Brief History of Time|1988|Stephen Hawking|Science|6|6
+BOOK|B004|Clean Code|2008|Robert C. Martin|Technology|2|1
+BOOK|B005||2020|Author|Genre|1|1
+MEMBER|M001|Aysha Ayed|2024|aysha.ayed@gmail.com|B004
+MEMBER|M002|Almaha Kamil|2024|bob.new@example.com|B001
+MEMBER|M003|Maram Mohammed|2024|maram.mohammed@gmail.com|
+MEMBER|M004|Wasan Wagdi|2024|wasan.wagdi@gmail.com|
+MEMBER|M005|Abeer Mohammed|2024|abeer.mohammed@gmail.com|
+MEMBER|M006|Ranim Saed|2024|ranim.saed@gmail.com|
